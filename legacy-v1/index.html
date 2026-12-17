@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GenAI Interview Prep · Interactive Roadmap</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="bg-aurora" aria-hidden="true">
+<span></span><span></span><span></span>
+</div>
+
+<header class="site-header">
+<div class="wrap">
+<div class="brand">
+<div class="logo" aria-hidden="true">◆</div>
+<div>
+<h1>GenAI Interview Preparation</h1>
+<p class="sub">43 Core Topics + 2026 Market Update · Workflows · Architecture · 6-Week Curriculum</p>
+</div>
+</div>
+
+<div class="header-actions">
+<button id="themeToggle" class="btn ghost" title="Toggle theme" aria-label="Toggle theme">
+<span class="theme-icon">🌙</span>
+</button>
+<button id="resetBtn" class="btn ghost" title="Reset all progress">Reset</button>
+</div>
+</div>
+
+<div class="wrap progress-dash">
+<div class="ring-wrap">
+<svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
+<circle class="ring-bg" cx="60" cy="60" r="52" />
+<circle class="ring-fg" cx="60" cy="60" r="52" />
+</svg>
+<div class="ring-label">
+<span id="ringPct">0%</span>
+<small>complete</small>
+</div>
+</div>
+<div class="dash-stats">
+<div class="stat">
+<span class="stat-num" id="statDone">0</span>
+<span class="stat-label">Completed</span>
+</div>
+<div class="stat">
+<span class="stat-num" id="statTotal">0</span>
+<span class="stat-label">Total items</span>
+</div>
+<div class="stat">
+<span class="stat-num" id="statStreak">0</span>
+<span class="stat-label">Sections done</span>
+</div>
+<div class="track">
+<div class="track-bar"><div class="track-fill" id="trackFill"></div></div>
+<p class="track-caption" id="trackCaption">Start checking off topics to build momentum.</p>
+</div>
+</div>
+</div>
+
+<nav class="filters wrap" aria-label="Filter and search">
+<div class="search-box">
+<span class="search-icon" aria-hidden="true">🔎</span>
+<input id="search" type="search" placeholder="Search topics, workflows, keywords…" aria-label="Search" />
+</div>
+<div class="chip-row" id="filterChips" role="tablist">
+<button class="chip active" data-filter="all">All</button>
+<button class="chip" data-filter="todo">To do</button>
+<button class="chip" data-filter="done">Done</button>
+</div>
+</nav>
+</header>
+
+<main class="wrap" id="content"><!-- rendered by JS --></main>
+
+<button id="toTop" class="to-top" title="Back to top" aria-label="Back to top">↑</button>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<footer class="site-footer">
+<p>Progress saved locally in your browser · GenAI Interview Preparation Guide</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

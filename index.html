@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Engineer Roadmap · What Companies Expect (2026)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app" id="app">
+      <header class="topbar">
+        <button
+          class="icon-btn menu-btn"
+          id="menuBtn"
+          aria-label="Open navigation"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <a class="brand" href="#/home">
+          <span class="logo" aria-hidden="true">◆</span>
+          <span class="brand-text">
+            <strong>AI Engineer Roadmap</strong>
+            <small
+              >What companies expect from experienced GenAI engineers ·
+              2026</small
+            >
+          </span>
+        </a>
+
+        <div class="search" role="search">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input
+            id="search"
+            type="search"
+            placeholder="Search topics…  ( / )"
+            autocomplete="off"
+            aria-label="Search topics"
+            aria-controls="searchResults"
+          />
+          <div
+            id="searchResults"
+            class="search-results"
+            role="listbox"
+            hidden
+          ></div>
+        </div>
+
+        <div class="top-progress" title="Lessons and projects completed">
+          <svg viewBox="0 0 36 36" class="mini-ring" aria-hidden="true">
+            <circle cx="18" cy="18" r="15" class="mini-ring-bg" />
+            <circle cx="18" cy="18" r="15" class="mini-ring-fg" id="topRing" />
+          </svg>
+          <span
+            ><strong id="topPct">0%</strong
+            ><small id="topCount">0 / 0</small></span
+          >
+        </div>
+        <button
+          id="themeToggle"
+          class="icon-btn"
+          aria-label="Toggle theme"
+          title="Toggle theme"
+        >
+          🌙
+        </button>
+        <button
+          id="resetBtn"
+          class="btn ghost small"
+          title="Reset all progress"
+        >
+          Reset
+        </button>
+      </header>
+
+      <div class="layout">
+        <nav class="rail" id="rail" aria-label="Main topics"></nav>
+        <nav class="subnav" id="subnav" aria-label="Subtopics"></nav>
+        <main class="content" id="content" tabindex="-1"></main>
+      </div>
+      <div class="scrim" id="scrim" hidden></div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <!-- Content: one file per main topic. Order of script tags = order in the sidebar. -->
+    <script src="data/00-core.js"></script>
+    <script src="data/01-start.js"></script>
+    <script src="data/02-foundations.js"></script>
+    <script src="data/03-llm.js"></script>
+    <script src="data/04-rag.js"></script>
+    <script src="data/05-agents.js"></script>
+    <script src="data/06-tools.js"></script>
+    <script src="data/07-eval.js"></script>
+    <script src="data/08-security.js"></script>
+    <script src="data/09-production.js"></script>
+    <script src="data/10-design.js"></script>
+    <script src="data/11-specialized.js"></script>
+    <script src="data/12-projects.js"></script>
+    <script src="data/13-interview.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
